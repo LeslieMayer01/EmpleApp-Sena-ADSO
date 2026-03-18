@@ -1,0 +1,15 @@
+Algoritmo VentaCamisas
+	Definir precio, suma, totalPesos Como Real
+	Definir i Como Entero
+	Definir tasa Como Real
+	tasa <- 4000
+	suma <- 0
+	Para i<-1 Hasta 5 Hacer
+		Escribir 'Digite el precio de la camisa ', i, ' en dólares:'
+		Leer precio
+		suma <- suma+precio
+	FinPara
+	totalPesos <- suma*tasa
+	Escribir 'Total en dólares: ', suma
+	Escribir 'Total en pesos: ', totalPesos
+FinAlgoritmo
